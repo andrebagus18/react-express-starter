@@ -129,6 +129,7 @@ http://localhost:3000
 
 - Express
 - PostgreSQL (pg)
+- Sequelize
 - CORS
 - dotenv
 - Nodemon
